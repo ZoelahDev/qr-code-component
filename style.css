@@ -21,18 +21,28 @@ body{
 
 .title{
     margin-top: 30px;
-    margin-bottom: 30px;
-    font-size: 20px;
-    font-weight: bold;
-    line-height: 25px;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.2;
+    font-family: "Outfit", sans-serif;
+    color: hsl(218, 44%, 22%);
 }
 
 .description{
-    margin-bottom: 30px;
+   font-size: 15px;
+   font-family: "Outfit", sans-serif;
+   font-weight: 400;
+   line-height: 1.4;
+   letter-spacing: 0.2px;
+   color: hsl(216, 15%, 48%);
 }
 
 .bloc{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
     line-height: 25px;
     justify-self: center;
     max-width: 250px;
+    margin-bottom: 24px;
 }
